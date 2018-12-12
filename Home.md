@@ -1,1 +1,1 @@
-[api](Docs)
+[api](package.json)
