@@ -1,1 +1,1 @@
-[Dynamically created doc]([a relative link](Docs/api.md))
+[Docs/api.md](Docs/api.md))
