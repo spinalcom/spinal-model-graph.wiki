@@ -1,1 +1,1 @@
-[api](Docs/markdown/api.md)
+[api](Docs)
