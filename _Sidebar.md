@@ -8,3 +8,4 @@
 * [SpinalNodePointer](https://github.com/spinalcom/spinal-model-graph/blob/master/Docs/markdown/api.md#SpinalNodePointer)
 * [SpinalMap](https://github.com/spinalcom/spinal-model-graph/blob/master/Docs/markdown/api.md#SpinalMap)
 * [SpinalSet](https://github.com/spinalcom/spinal-model-graph/blob/master/Docs/markdown/api.md#SpinalSet)
+* [Utilities](https://github.com/spinalcom/spinal-model-graph/blob/master/Docs/markdown/api.md#Functions)
